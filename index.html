@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SemarangSpot | Temukan Tempat Terbaik di Semarang</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/x-icon" href="images/logo.png">
+</head>
+<body>
+    <!-- NAVIGATION BAR -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">📍</span>
+                <span class="logo-text">Semarang<span class="logo-highlight">Spot</span></span>
+            </a>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="index.html" class="nav-link active"><i class="fas fa-home"></i> Beranda</a>
+                <a href="pages/wisata.html" class="nav-link"><i class="fas fa-landmark"></i> Wisata</a>
+                <a href="pages/kuliner.html" class="nav-link"><i class="fas fa-utensils"></i> Kuliner</a>
+                <a href="pages/tentang.html" class="nav-link"><i class="fas fa-info-circle"></i> Tentang</a>
+                <a href="pages/kontak.html" class="nav-link"><i class="fas fa-envelope"></i> Kontak</a>
+            </div>
+            
+            <div class="nav-toggle" id="navToggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <h1 class="hero-title">Jelajahi <span class="highlight">Keindahan</span> Semarang</h1>
+                <p class="hero-subtitle">Temukan spot wisata terbaik, kuliner legendaris, dan pengalaman tak terlupakan di Kota Atlas</p>
+                
+                <div class="search-box">
+                    <input type="text" placeholder="Cari spot favoritmu... (contoh: Lawang Sewu, Lumpia)">
+                    <button class="search-btn"><i class="fas fa-search"></i> Cari</button>
+                </div>
+                
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Spot Wisata</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100+</span>
+                        <span class="stat-label">Tempat Kuliner</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Update Info</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED SPOTS -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Spot <span class="highlight">Unggulan</span></h2>
+                <p class="section-subtitle">Tempat wajib dikunjungi di Semarang</p>
+            </div>
+            
+            <div class="spots-grid">
+                <!-- Spot 1 -->
+                <div class="spot-card">
+                    <div class="spot-image" style="background-image: url('images/lawang-sewu.jpg');">
+                        <span class="spot-badge">Ikon Sejarah</span>
+                    </div>
+                    <div class="spot-content">
+                        <h3 class="spot-title">Lawang Sewu</h3>
+                        <p class="spot-desc">Bangunan ikonik peninggalan Belanda dengan 1000 pintu dan kisah misterius.</p>
+                        <div class="spot-info">
+                            <span><i class="fas fa-map-marker-alt"></i> Jl. Pemuda, Sekayu</span>
+                            <span><i class="fas fa-clock"></i> 07.00 - 21.00 WIB</span>
+                        </div>
+                        <a href="#" class="spot-btn">Lihat Detail <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Spot 2 -->
+                <div class="spot-card">
+                    <div class="spot-image" style="background-image: url('images/kota-lama.jpg');">
+                        <span class="spot-badge">Fotogenic</span>
+                    </div>
+                    <div class="spot-content">
+                        <h3 class="spot-title">Kota Lama</h3>
+                        <p class="spot-desc">Little Netherland dengan bangunan kolonial yang instagrammable.</p>
+                        <div class="spot-info">
+                            <span><i class="fas fa-map-marker-alt"></i> Jl. Letjen Suprapto</span>
+                            <span><i class="fas fa-clock"></i> 24 Jam</span>
+                        </div>
+                        <a href="#" class="spot-btn">Lihat Detail <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Spot 3 -->
+                <div class="spot-card">
+                    <div class="spot-image" style="background-image: url('images/lumpia.jpg');">
+                        <span class="spot-badge">Kuliner Legendaris</span>
+                    </div>
+                    <div class="spot-content">
+                        <h3 class="spot-title">Lumpia Semarang</h3>
+                        <p class="spot-desc">Kuliner khas Semarang dengan isian rebung yang menggugah selera.</p>
+                        <div class="spot-info">
+                            <span><i class="fas fa-map-marker-alt"></i> Gang Lombok</span>
+                            <span><i class="fas fa-clock"></i> 08.00 - 17.00 WIB</span>
+                        </div>
+                        <a href="#" class="spot-btn">Lihat Detail <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="pages/wisata.html" class="btn-primary">Lihat Semua Spot <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Jelajahi Berdasarkan <span class="highlight">Kategori</span></h2>
+                <p class="section-subtitle">Temukan spot sesuai minat Anda</p>
+            </div>
+            
+            <div class="categories-grid">
+                <a href="#" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-landmark"></i>
+                    </div>
+                    <h3>Wisata Sejarah</h3>
+                    <p>Petualangan ke masa lalu</p>
+                </a>
+                
+                <a href="#" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Kuliner Khas</h3>
+                    <p>Rasa autentik Semarang</p>
+                </a>
+                
+                <a href="#" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <h3>Spot Foto</h3>
+                    <p>Instagrammable places</p>
+                </a>
+                
+                <a href="#" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-shopping-bag"></i>
+                    </div>
+                    <h3>Oleh-Oleh</h3>
+                    <p>Buah tangan khas</p>
+                </a>
+                
+                <a href="#" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-tree"></i>
+                    </div>
+                    <h3>Wisata Alam</h3>
+                    <p>Keindahan alam Semarang</p>
+                </a>
+                
+                <a href="#" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-coffee"></i>
+                    </div>
+                    <h3>Nongkrong</h3>
+                    <p>Cafe & tempat hangout</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAP SECTION -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Peta <span class="highlight">Interaktif</span></h2>
+                <p class="section-subtitle">Temukan lokasi spot di Semarang</p>
+            </div>
+            
+            <div class="map-container">
+                <div class="map-placeholder">
+                    <div class="map-overlay">
+                        <h3>Peta SemarangSpot</h3>
+                        <p>Semua spot wisata akan ditampilkan di peta interaktif</p>
+                        <button class="btn-secondary"><i class="fas fa-map-marked-alt"></i> Buka Peta Lengkap</button>
+                    </div>
+                    <div class="map-points">
+                        <div class="map-point" style="top: 30%; left: 40%;" title="Lawang Sewu"></div>
+                        <div class="map-point" style="top: 45%; left: 50%;" title="Kota Lama"></div>
+                        <div class="map-point" style="top: 60%; left: 35%;" title="Sam Poo Kong"></div>
+                        <div class="map-point" style="top: 55%; left: 60%;" title="Kampung Pelangi"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon">📍</span>
+                        <span class="logo-text">Semarang<span class="logo-highlight">Spot</span></span>
+                    </a>
+                    <p class="footer-desc">Panduan lengkap untuk menjelajahi keindahan Kota Semarang. Temukan spot wisata, kuliner, dan pengalaman terbaik.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Menu Cepat</h3>
+                    <a href="index.html">Beranda</a>
+                    <a href="pages/wisata.html">Wisata</a>
+                    <a href="pages/kuliner.html">Kuliner</a>
+                    <a href="pages/tentang.html">Tentang Kami</a>
+                    <a href="pages/kontak.html">Kontak</a>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Kategori</h3>
+                    <a href="#">Wisata Sejarah</a>
+                    <a href="#">Kuliner Khas</a>
+                    <a href="#">Spot Foto</a>
+                    <a href="#">Wisata Alam</a>
+                    <a href="#">Tempat Nongkrong</a>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Kontak Kami</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Semarang, Jawa Tengah</p>
+                    <p><i class="fas fa-envelope"></i> info@semarangspot.com</p>
+                    <p><i class="fas fa-phone"></i> (024) 1234-5678</p>
+                    
+                    <div class="newsletter">
+                        <h4>Berlangganan Info</h4>
+                        <input type="email" placeholder="Email Anda">
+                        <button class="btn-subscribe">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 SemarangSpot. Hak Cipta Dilindungi.</p>
+                <p>Dibuat dengan <i class="fas fa-heart" style="color: #ff4757;"></i> untuk Kota Semarang</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
